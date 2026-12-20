@@ -1,92 +1,92 @@
-# Git ignore file for BTech CSE Study Materials
+# --- dependencies & build output
+node_modules/
+dist/
+.vite/
+.cache/
+.parcel-cache/
+.eslintcache
+*.tsbuildinfo
 
-# Script files - exclude from repo
-*.bat
-*.py
+# --- tests & reports
+coverage/
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+.nyc_output/
 
-# OS files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
+# --- local-only working data (admin inbox, drafts, trash, extracted archives, backups)
+.local/
+staging/
+extracted/
+backup/
+backups/
+recovery/
+*.zip
+*.7z
+*.rar
+Graphic Era Hill*/
+Graphic Era Deemed/
+Graphic\ Era*/
 
-# IDE
-.vscode/
-.idea/
+# --- internal development coordination (never published)
+AI_LOG/
+.claude/
+.claude-*/
+CLAUDE.md
+CLAUDE.local.md
+*.claude.log
+
+# --- secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
+.npmrc
+.netrc
+*.token
+
+# --- databases, logs, temporary files
+*.sqlite
+*.sqlite3
+*.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
 *.swp
 *.swo
 *~
-.project
-.classpath
-.c9/
-*.sublime-workspace
+tmp/
+temp/
+*.tmp.mjs
 
-# Python
+# --- Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual environments
+.pytest_cache/
+.venv/
 venv/
-ENV/
-env/
 
-# Node (if used in future)
-node_modules/
-npm-debug.log
-yarn-error.log
-
-# Local testing
-.env
-.env.local
-.env.*.local
-
-# Temporary files
-*.tmp
-*.bak
-*.log
-temp/
-tmp/
-
-# Large files (PDFs are tracked but can exclude if needed)
-# *.pdf
-
-# Website build artifacts
-.jekyll-cache/
-.jekyll-metadata
-
-# Browser history
-.history/
-
-# System files
-.AppleDouble
-.LSOverride
-
-# Editor backups
-*.rej
-*.orig
-
-# Cache files
-.cache/
-.prettierignore
+# --- editors & OS
+.vscode/
+.idea/
+*.sublime-workspace
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/

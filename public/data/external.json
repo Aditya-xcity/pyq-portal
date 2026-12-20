@@ -1,0 +1,289 @@
+[
+ {
+  "resourceType": "lab-manual",
+  "title": "Basic Civil Lab",
+  "url": "https://drive.google.com/drive/folders/1phkEA09IK4SHjUsalfssJmotzhKyHCPA?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "description": "Surveying, materials testing",
+  "id": "ext-lab-manual-01"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Basic Civil Engineering Lab",
+  "url": "https://drive.google.com/drive/folders/1phkEA09IK4SHjUsalfssJmotzhKyHCPA?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-02"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Basic Electronics Engineering",
+  "url": "https://drive.google.com/drive/folders/1uFdOc1-zzSYyLlGraJ5ep7IvMy7gGcyr?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-03"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Design Thinking",
+  "url": "https://drive.google.com/drive/folders/1qOcKo6AWLTHnc_cOnFMgncnNoS2JugHU?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-04"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Electrical",
+  "url": "https://drive.google.com/drive/folders/1CTLVXjeZPaU_sDa1EK7eFbOsTtLdzZ8R?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-05"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Engineering Chemistry",
+  "url": "https://drive.google.com/drive/folders/1Gfam1BWLTC7ScfWM5y4mnmqM1Sidq1fS?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-06"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Graphic and Design Lab",
+  "url": "https://drive.google.com/drive/folders/1egYwfHvCsqU5pUzIbMBJDKhPpd302Qel?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-07"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Physics Lab",
+  "url": "https://drive.google.com/drive/folders/1k_X9ewZrwtqg5p9D1E6L3AMbhpvEs3-1?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-08"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "TCS Sem 1",
+  "url": "https://drive.google.com/drive/folders/1Hq-Ji_ngqru-mA9X2yJ7zfI5jJ6wwmod?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-09"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "TCS Sem 2",
+  "url": "https://drive.google.com/drive/folders/1HxCuillAokt1mb9VybR7RSQFQ3PGyilW?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-10"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Workshop",
+  "url": "https://drive.google.com/drive/folders/1FaXLpzxCwzD8wI8uTEoBrglzVpMBUD0a?usp=drive_link",
+  "semesters": [
+   1,
+   2
+  ],
+  "status": "available",
+  "id": "ext-lab-manual-11"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Logic Design Lab",
+  "url": "https://drive.google.com/drive/folders/1f3Iea7bbOI2OgW1q6rGZ49sSPsedj-Pu?usp=drive_link",
+  "semesters": [
+   3
+  ],
+  "status": "available",
+  "description": "Digital logic design principles",
+  "id": "ext-lab-manual-12"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Oops Lab",
+  "url": "https://drive.google.com/drive/folders/1VnVtiERK0Z73-zNH07BoIzlhjR0EUsIc?usp=drive_link",
+  "semesters": [
+   3
+  ],
+  "status": "available",
+  "description": "Object-oriented programming concepts",
+  "id": "ext-lab-manual-13"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Data Structures Lab",
+  "url": "https://drive.google.com/drive/folders/1u89e_C-e2OOdv0ljWJf0oTrwR1gHbE_0?usp=drive_link",
+  "semesters": [
+   3
+  ],
+  "status": "available",
+  "description": "Fundamental data structures and algorithms",
+  "id": "ext-lab-manual-14"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Term Work",
+  "url": "https://drive.google.com/file/d/1AVyExil14AT1ydaJvPlo7TcD4eHHNnGO/view?usp=drive_link",
+  "semesters": [
+   3
+  ],
+  "status": "available",
+  "description": "Term work assignments",
+  "id": "ext-lab-manual-15"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Microprocessor Lab",
+  "url": "https://drive.google.com/drive/folders/1CInCGKkQa9M-7wMOeKXarnfoqlHqR52x",
+  "semesters": [
+   4
+  ],
+  "status": "available",
+  "description": "8085, 8086 architectures",
+  "id": "ext-lab-manual-16"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "Java Lab",
+  "url": "https://drive.google.com/drive/folders/148v7mEoyI4au3inyljSoNBcXMy5yduxO",
+  "semesters": [
+   4
+  ],
+  "status": "available",
+  "description": "OOP, multithreading, collections",
+  "id": "ext-lab-manual-17"
+ },
+ {
+  "resourceType": "lab-manual",
+  "title": "DAA Lab",
+  "url": "https://drive.google.com/drive/folders/1nwurabGNYJ6XQ6TdwUiitTgBEzwY5i_F",
+  "semesters": [
+   4
+  ],
+  "status": "available",
+  "description": "algorithms & complexity",
+  "id": "ext-lab-manual-18"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 1 syllabus",
+  "url": "https://drive.google.com/drive/folders/1SN9R2QIRsYkZhSLVssScRMouoHh2toha",
+  "semesters": [
+   1
+  ],
+  "status": "available",
+  "id": "ext-syllabus-19"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 2 syllabus",
+  "url": "https://drive.google.com/drive/folders/1TXT7E8V9SQbuknXXc7y00LX8IAPmCRkT",
+  "semesters": [
+   2
+  ],
+  "status": "available",
+  "id": "ext-syllabus-20"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 3 syllabus",
+  "url": "https://drive.google.com/drive/folders/1F6qERm14oH6ZAaB9OOssL4y8i3ewAr1l",
+  "semesters": [
+   3
+  ],
+  "status": "available",
+  "id": "ext-syllabus-21"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 4 syllabus",
+  "url": "https://drive.google.com/drive/folders/1svgHXe9E5WH8o_bxR4SCN35ZAw_BGuCZ",
+  "semesters": [
+   4
+  ],
+  "status": "available",
+  "id": "ext-syllabus-22"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 5 syllabus",
+  "url": "https://drive.google.com/drive/folders/1oZhlLGTMNZ7yUch6XEJxzQcJejqTWhzj?usp=drive_link",
+  "semesters": [
+   5
+  ],
+  "status": "available",
+  "id": "ext-syllabus-23"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 6 syllabus",
+  "url": null,
+  "semesters": [
+   6
+  ],
+  "status": "unavailable",
+  "id": "ext-syllabus-24"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 7 syllabus",
+  "url": null,
+  "semesters": [
+   7
+  ],
+  "status": "unavailable",
+  "id": "ext-syllabus-25"
+ },
+ {
+  "resourceType": "syllabus",
+  "title": "Semester 8 syllabus",
+  "url": null,
+  "semesters": [
+   8
+  ],
+  "status": "unavailable",
+  "id": "ext-syllabus-26"
+ },
+ {
+  "resourceType": "front-page",
+  "title": "Introduction / front pages",
+  "url": "https://drive.google.com/drive/folders/1pVTpTB8PLrDP3BXFfdnHnxM2oOzNWXt1",
+  "status": "available",
+  "description": "Assignment and practical file introduction pages.",
+  "id": "ext-front-page-27"
+ }
+]

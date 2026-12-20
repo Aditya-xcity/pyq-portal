@@ -1,0 +1,70 @@
+name: CI and GitHub Pages deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - name: Type check
+        run: npm run typecheck
+      - name: Validate metadata, detect duplicates, check deployment size
+        run: FULL_HASH=1 npm run validate
+      - name: Unit tests (frontend + admin security)
+        run: npx vitest run
+      - name: ZIP import safety tests
+        run: python -I -m unittest discover -s tests/python
+      - name: Production build
+        run: npm run build
+      - name: Check built site size (GitHub Pages limit is 1 GB)
+        run: |
+          size=$(du -sm dist | cut -f1)
+          echo "dist is ${size} MB"
+          test "$size" -lt 950
+      - name: Broken link check (every published PDF is served as a PDF)
+        run: |
+          npx vite preview --host 127.0.0.1 --port 4173 --strictPort &
+          npx wait-on -t 60000 http://127.0.0.1:4173/pyq-portal/
+          npm run check-links
+      - name: Browser tests (mobile, tablet, desktop)
+        run: |
+          npx playwright install --with-deps chromium
+          npx playwright test
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

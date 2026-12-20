@@ -1,0 +1,40 @@
+{
+  "name": "pyq-portal",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Graphic Era academic resource portal: PYQs, notes, lab manuals, syllabus and front pages.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate": "node tools/validate.mjs",
+    "check-links": "node tools/check-links.mjs",
+    "test": "vitest run && python -I -m unittest discover -s tests/python",
+    "test:e2e": "playwright test",
+    "admin": "node admin/server.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "5.6",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9",
+    "wait-on": "^9.5.1"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}
